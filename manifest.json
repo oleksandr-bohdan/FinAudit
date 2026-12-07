@@ -1,0 +1,1 @@
+{"name": "FinAudit — личные финансы", "short_name": "FinAudit", "id": "/", "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#f4f4f6", "theme_color": "#f4f4f6", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}

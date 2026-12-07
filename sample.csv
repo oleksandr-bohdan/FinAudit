@@ -1,0 +1,5 @@
+date,description,amount,currency,account
+2026-12-01,Salary,2500,EUR,Example
+2026-12-01,Rent,-750,EUR,Example
+2026-12-02,Lidl,-50,EUR,Example
+2026-12-03,Spotify,-11.99,EUR,Example

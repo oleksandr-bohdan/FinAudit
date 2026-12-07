@@ -1,0 +1,9 @@
+# Copy to .env; never commit .env or secrets.
+DOMAIN=your-domain.example
+APP_PASSWORD=REPLACE_WITH_RANDOM_LONG_PASSWORD
+EB_APP_ID=
+EB_KEY_FILE=
+MONO_TOKEN_FILE=
+VAULT_KEY_FILE=
+OPENAI_API_KEY=
+OPENAI_MODEL=

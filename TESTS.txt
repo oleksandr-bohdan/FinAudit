@@ -1,0 +1,65 @@
+TAP version 13
+# Subtest: multi currency excludes confirmed transfers and reports missing
+ok 1 - multi currency excludes confirmed transfers and reports missing
+  ---
+  duration_ms: 1.346178
+  type: 'test'
+  ...
+# Subtest: capital separates debt and available cash
+ok 2 - capital separates debt and available cash
+  ---
+  duration_ms: 0.294865
+  type: 'test'
+  ...
+# Subtest: transfer matching requires distinct accounts, confirms only by user
+ok 3 - transfer matching requires distinct accounts, confirms only by user
+  ---
+  duration_ms: 1.110072
+  type: 'test'
+  ...
+# Subtest: duplicate matching and category preservation on repeated sync
+ok 4 - duplicate matching and category preservation on repeated sync
+  ---
+  duration_ms: 0.564621
+  type: 'test'
+  ...
+# Subtest: projection no return and positive return
+ok 5 - projection no return and positive return
+  ---
+  duration_ms: 0.283097
+  type: 'test'
+  ...
+# Subtest: vault encrypts data, rejects tampering, survives reload
+ok 6 - vault encrypts data, rejects tampering, survives reload
+  ---
+  duration_ms: 2.600918
+  type: 'test'
+  ...
+# Subtest: NBU official rate normalization
+ok 7 - NBU official rate normalization
+  ---
+  duration_ms: 0.486884
+  type: 'test'
+  ...
+# Subtest: debt payoff and insufficient payments
+ok 8 - debt payoff and insufficient payments
+  ---
+  duration_ms: 0.142715
+  type: 'test'
+  ...
+# Subtest: balances, currency, pending filtering, rate limit, rotation
+ok 9 - balances, currency, pending filtering, rate limit, rotation
+  ---
+  duration_ms: 4.097934
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 74.769994
+HTTP smoke test completed: state, backup/restore, conflicts, authentication and CSRF Origin checks.
